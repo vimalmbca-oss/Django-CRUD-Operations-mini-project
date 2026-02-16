@@ -1,0 +1,48 @@
+body
+{
+    background-image: url(pexels-cookiecutter-1148820.jpg);
+    background-size:cover;
+}
+table,tr,th,td
+        {
+            border: 2px solid;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 6px;
+            background-color: whitesmoke;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 14px;
+            margin-left: 30px;
+        }
+        h1
+        {
+            text-align: center;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: whitesmoke;
+            margin-top: 70px;
+        }
+        .b
+        {
+             margin-left: 560px;
+            padding: 15px;
+            border-radius: 4px;
+            background-color: blue;
+            border: none;
+            color: whitesmoke;
+            font-size: 12px;
+             width: 20.3%; 
+        }
+        .b:hover
+        {
+             background-color:green;
+        }
+        .c
+        {
+            background-color: blue;
+            color: whitesmoke;
+            border-radius: 5px;
+        }
+        .c:hover
+        {
+          background-color:green;  
+        }

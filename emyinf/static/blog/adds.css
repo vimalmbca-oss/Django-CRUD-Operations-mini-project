@@ -1,0 +1,78 @@
+       .a
+        {
+            text-align: center;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: whitesmoke;
+        }
+        form
+        {
+            margin-left: 420px;
+            gap: 15px;
+            color: whitesmoke;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: whitesmoke;
+            font-size: 14px;
+            padding: 70px;
+            background-color: rgb(0, 0, 0,0.4);
+            width: 500px;
+            border-radius: 25px;
+        }
+        input,textarea
+        {
+            display:flex;
+            width: 80%;
+            padding: 8px;
+            border-radius: 4px;
+            border: none;
+            font-size: 17px;
+        }
+        label
+        {
+            font-size: 17px;
+        }
+        select
+        {
+            display:flex;
+            width: 83%;
+            padding: 8px;
+            border-radius: 4px;
+            border: none;
+            font-size: 17px;
+        }
+        .b
+        {
+            margin-left: 50px;
+            padding: 15px;
+            border-radius: 4px;
+            background-color: blue;
+            border: none;
+            color: whitesmoke;
+            font-size: 12px;
+            width: 41%;
+        }
+        .c
+        {
+            margin-left: 500px;
+            padding: 15px;
+            border-radius: 4px;
+            background-color: blue;
+            border: none;
+            color: whitesmoke;
+            font-size: 12px; 
+            width: 27.3%;
+        }
+        .c:hover
+        {
+            background-color:green;
+
+        }
+        .b:hover
+        {
+            background-color:green; 
+        }
+
+        body
+        {
+            background-image: url(WD-D-banner.jpg);
+            background-size:cover;
+        }

@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+</head>
+<body>
+    <h1>EMPLOYEES LIST</h1><br><br>
+    <table>
+        <tr>
+            <th>EMPY_ID</th>
+            <th>NAME</th>
+            <th>AGE</th>
+            <th>DOB</th>
+            <th>GENDER</th>
+            <th>PH_NO</th>
+            <th>ADDRESS</th>
+            <th>JOB_DSCE</th>
+            <th>EMP_TYPE</th>
+            <th>WO_LOCATION</th>
+            <th>SALARY</th>
+            <th>EDIT</th>
+            <th>DELETE</th>
+        </tr>
+        {% for emp in emps %}
+        <tr>
+            <td>{{emp.id}}</td>
+            <td>{{emp.NAME}}</td>
+            <td>{{emp.AGE}}</td>
+            <td>{{emp.DOB}}</td>
+            <td>{{emp.GENDER}}</td>
+            <td>{{emp.CONTACT_NO}}</td>
+            <td>{{emp.ADDRESS}}</td>
+            <td>{{emp.JOB_DESC}}</td>
+            <td>{{emp.EMPLOYEMENT_TYPE}}</td>
+            <td>{{emp.WORK_LOCATION}}</td>
+            <td>{{emp.SALARY}}</td>
+            <td>
+                <a href="{% url 'edit_emp' emp.id %}"><button class="c">EDIT</button></a>
+            </td>
+            <td>
+                <a href="{% url 'delete_emp' emp.id %}"><button class="c">DELETE</button></a>
+            </td>
+        </tr>
+        {%  endfor %}
+    </table><br>
+    <a href="{% url 'emp_add' %}">
+        <button class="b">ADD-INFO</button>
+    </a>
+
+</body>
+</html>

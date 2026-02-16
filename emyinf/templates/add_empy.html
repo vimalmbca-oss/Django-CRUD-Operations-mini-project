@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'blog/adds.css' %}">
+    
+</head>
+<body>
+    <h1 class="a">EMPLOYEE INFORMATIONS</h1>
+    <form method="POST">
+        {%  csrf_token %}
+        {{ form.as_p }}
+        <button class="b">SUBMITE</button>
+    </form><br>
+    <a href="{% url 'emp_list' %}">
+        <button class="c">GO TO LIST</button>
+    </a>
+</body>
+</html>
